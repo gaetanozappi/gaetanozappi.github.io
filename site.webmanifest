@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "My CV - Personal Portfolio",
+  "short_name": "My CV",
+  "description": "Personal portfolio and curriculum vitae",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f7f8",
+  "theme_color": "#2197f3"
+}

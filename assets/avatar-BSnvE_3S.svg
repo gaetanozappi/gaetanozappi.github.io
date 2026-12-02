@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="[ Contact__svg ]" viewBox="50 40 110 130">
+  <defs>
+    <clipPath id="a">
+      <path d="M39 153.73s31.57 19.71 77.26 15.21 90.18-37.23 90.36-72.33-8.82-80.28-33.59-86.29C136.84-6.57 114.13-5.82 88-2.82S34.73 11.45 16.71 48.24C-1.5 66.64-4.88 125.2 39 153.73" fill="none"/>
+    </clipPath>
+    <clipPath id="b">
+      <path d="M98.93 112.17c2.78 1.59 7.5 1.67 9.31 1.17 2.3-.62 5.68-1.48 5.59-5.35-.06-3.22-2.93-3.73-4.72-3.41-5 .91-5.46-.2-8.93-.39-2.61-.14-4.28 1.23-4.43 3.8-.12 2.13 1.91 3.46 3.18 4.18" fill="none"/>
+    </clipPath>
+  </defs>
+  <g data-name="me" data-svg-origin="41.8001823425293 36.487213134765625" style="opacity:1;transform-origin:0 0" clip-path="url(#a)">
+    <path class="hair" d="M125.459 52.62c2.53 1.26 10.092-.433 14.782 17.237 2.74 19.22 3.072 21.928 3.922 26.158s3.023 10.292 7.883 19.212.81 13.68.81 13.68l-7.27 6.61s3.29-11.81-2.51-16.93c0 0 1.92 13.11 0 15.85s-8.33 6.46-8.33 6.46-2.37-4.23-4.83-9 2.65 10.25.08 11.29-17.93 5.84-29.16 3.6-20.51-4.66-22.85-5.4c0 0 2.62-1.28.74-7.12s-.92-7.09-1.45-6.52-2 2.77-1 7a6.88 6.88 0 0 1-1.83 6.7s-6.78-4.34-12.17-4.86a49.5 49.5 0 0 1-9-1.66s-1.77-8.248 2.58-19.31c4.441-11.294 6.877-10.451 7.599-24.657.599-11.798-4.604-20.419 12.546-30.079s39.208-17.391 49.458-8.261" fill="#2b343b" fill-rule="evenodd" data-svg-origin="51.900489807128906 36.487213134765625"/>
+    <path d="M114.26 143.16v-14a9.22 9.22 0 1 0-18.43 0v14c-15.27 2.84-24.74 15.08-24.74 27.33H139c0-12.24-9.5-24.49-24.74-27.33" fill="#ede3d1"/>
+    <path d="M105.61 167c-30.17 0-25.36-40-25.36 15.84h25.35l25-2.14c-.05-55.79 5.17-13.7-24.99-13.7z" fill="#fff" stroke="#404040" stroke-miterlimit="10" stroke-width=".5"/>
+    <path d="M95.82 142.87c-16 1.84-29.37 19.5-29.37 40h29.37z" fill="#404040"/>
+    <path data-name="shoulder" d="M114.23 142.67c15.76 1.85 29 19.6 29 40.2h-29z" fill="#404040"/>
+    <path data-name="shadow" d="M95.82 122.36h18.41v14.31s-10.5 5.54-18.41 0z" fill="#efceb9"/>
+    <g data-svg-origin="63.52000045776367 41.32672119140625" style="transform-origin:0 0">
+      <g class="ear" data-svg-origin="80.51000213623047 105.0994873046875" style="transform-origin:0 0">
+        <path d="M65.395 102.798c.082 4.583 1.747 11.978 6.328 11.827a8.36 8.36 0 0 0 8.51-8.1 8.21 8.21 0 0 0-8.51-8.1c-4.58-.067-6.208-.205-6.328 4.373" fill="#ede3d1"/>
+        <path d="M68.263 105.905a17 17 0 0 1 4.14.41c1.07.31 1.94 1 3 1.31a.39.39 0 0 0 .43-.57c-1.15-2.38-5.49-1.86-7.58-1.67a.26.26 0 0 0 0 .52z" fill="#2b343b"/>
+      </g>
+      <g class="ear" data-svg-origin="127.48999786376953 105.21952819824219" style="transform-origin:0 0">
+        <path d="M141.208 102.999c-.076 4.541-.942 11.817-5.483 11.722a8.35 8.35 0 0 1-8.51-8.1 8.21 8.21 0 0 1 8.42-8.06c4.558-.062 5.437-.118 5.573 4.438" fill="#ede3d1"/>
+        <path d="M139.325 105.421c-2.1-.19-6.43-.72-7.59 1.67a.39.39 0 0 0 .44.57c1.07-.26 1.92-1 3-1.31a17.5 17.5 0 0 1 4.15-.41.26.26 0 0 0 0-.52" fill="#2b343b"/>
+      </g>
+      <g data-svg-origin="66.79736328125 41.32672119140625" transform="translate(.39 -.363)" style="transform-origin:0 0">
+        <rect x="73.99" y="48.26" width="61.54" height="80.49" rx="26.08" transform="rotate(180 104.76 88.5)" fill="#ede3d1"/>
+        <g data-svg-origin="74.3599853515625 77.77883911132812" style="transform-origin:0 0">
+          <path d="M120.73 79a9 9 0 0 0-4-1.22 9.8 9.8 0 0 0-4.19.87" fill="none" stroke="#2b343b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.04" data-svg-origin="112.54000091552734 77.77883911132812" transform="translate(1.268 -1.275)" style="transform-origin:0 0"/>
+          <path d="M97.12 79.41a9.5 9.5 0 0 0-4-1.11 10.6 10.6 0 0 0-4.2.76" fill="none" stroke="#2b343b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.04" data-svg-origin="88.92000579833984 78.29693603515625" transform="translate(1.268 -1.239)" style="transform-origin:0 0"/>
+          <g class="mouth-g">
+            <g clip-path="url(#b)" transform="translate(1.268 -.872)"/>
+            <path class="mouth" data-name="mouth" d="M98.268 106.648s7.06 4.62 14 1.59" fill="none" stroke="#2b343b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.04"/>
+          </g>
+          <g transform="translate(1.268 -.872)">
+            <ellipse cx="93" cy="88" rx="3" ry="4" style="fill:#2b343b;stroke-width:2.15086;stop-color:#000">
+              <animate id="c" attributeName="ry" attributeType="XML" to="1" begin="4s;c.end+4s" dur="0.2s" fill="remove" repeatCount="2"/>
+            </ellipse>
+            <ellipse style="opacity:1;fill:#2b343b;stroke-width:2.15086;stop-color:#000" ry="4" rx="3" cy="88" cx="117">
+              <animate id="d" attributeName="ry" attributeType="XML" to="1" begin="4s;d.end+4s" dur="0.2s" fill="remove" repeatCount="2"/>
+            </ellipse>
+          </g>
+          <path d="M103.658 97.258s3.09 1.55 5.78 0" fill="none" stroke="#e0d5c1" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path d="M101.695 59.383s23.205 6.224 28.955 10.534c4.35 6.36 4.87 17.81 7 17.81s.77-9.86.77-14.55-1.85-9.48-5-14.74-8.27-9.29-15.9-12a40.17 40.17 0 0 0-22.45-1.69c-7.81 1.62-13 3.55-18.23 8.31s-8.31 8.67-9.39 18.72 5.29 52.84 6.71 53.09 0-43.61 3.76-48.31c13.18-16.29 9.005-5.354 23.775-17.174" fill="#2b343b" data-svg-origin="66.79736328125 41.32672119140625"/>
+      </g>
+    </g>
+  </g>
+</svg>
